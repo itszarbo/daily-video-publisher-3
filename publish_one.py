@@ -15,7 +15,7 @@ import requests
 BUFFER_API_URL = "https://api.buffer.com"
 GITHUB_API_URL = "https://api.github.com"
 
-GITHUB_REPO = "yahyabeeet11-dev/daily-video-publisher-2"
+GITHUB_REPO = "itszarbo/daily-video-publisher-3"
 
 PLATFORMS = [
     p.strip().lower()
